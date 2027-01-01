@@ -22,7 +22,7 @@ OLD_HASH = b"c371061b19d8c7d7d6133c6a9bafe198fa944e50c1b31c9d8daa8d7f1fc2d2d6"
 OLD_PKG = b"me.weishu.kernelsu"
 OLD_IMM = 0x33B
 
-NEW_HASH = b"851660f299ca8bba1ce4914a917e7f689aaf11561210e471aa71ec7dda741366"
+NEW_HASH = b"a6ec4d1b4e9658a89fdff1bcf4a540e7d56147cd0fdafbefc3dfefbda904353d"
 NEW_PKG = b"com.aiwsvoe.su"
 NEW_IMM = 0x362
 assert len(NEW_HASH) == 64

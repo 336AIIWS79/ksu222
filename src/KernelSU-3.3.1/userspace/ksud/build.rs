@@ -231,7 +231,7 @@ fn main() {
             // AIIWSovoeSU fork: this source snapshot is not a git checkout, so use
             // the fork's fixed version instead of 0.0.0.
             println!("cargo:warning=Failed to get git version, using AIIWSovoeSU version");
-            (33301, "3.3.1-AIIWSovoeSU.1".to_string())
+            (33301, "3.3.1-AIIWSovoeSU.2".to_string())
         }
     };
     if env::var("KSU_PACKAGE_NAME").is_err() {

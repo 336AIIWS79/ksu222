@@ -3,7 +3,7 @@
     <string name="home">主页</string>
     <string name="home_not_installed">未安装</string>
     <string name="home_click_to_install">点击安装</string>
-    <string name="home_working">AIIWSovoeSU 已就绪</string>
+    <string name="home_working">ws面具已启用希望你天天开心</string>
     <string name="home_working_version">版本：%s</string>
     <string name="home_lkm_update_available">内嵌 LKM 有可用更新，点击更新</string>
     <string name="home_lkm_custom">自定义</string>
@@ -89,7 +89,7 @@
     <string name="reboot_to_apply">重启生效</string>
     <string name="module_magisk_conflict">因与 Magisk 有冲突，所有模块不可用！</string>
     <string name="home_learn_kernelsu">了解 AIIWSovoeSU</string>
-    <string name="home_learn_kernelsu_url">https://kernelsu.org/zh_CN/guide/what-is-kernelsu.html</string>
+    <string name="home_learn_kernelsu_url">https://github.com/336AIIWS79/ksu222</string>
     <string name="home_click_to_learn_kernelsu">了解如何安装 AIIWSovoeSU 以及如何开发模块</string>
     <string name="home_support_title">支持开发</string>
     <string name="home_support_content">AIIWSovoeSU 将保持免费开源，向开发者捐赠以表示支持</string>

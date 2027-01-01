@@ -14,7 +14,7 @@ extra["androidSourceCompatibility"] = JavaVersion.VERSION_21
 extra["androidTargetCompatibility"] = JavaVersion.VERSION_21
 // AIIWSovoeSU fork: fixed version so the build works without a git checkout.
 extra["managerVersionCode"] = 33301
-extra["managerVersionName"] = "3.3.1-AIIWSovoeSU.1"
+extra["managerVersionName"] = "3.3.1-AIIWSovoeSU.2"
 
 fun getGitCommitCount(): Int {
     val process = Runtime.getRuntime().exec(arrayOf("git", "rev-list", "--count", "HEAD"))
