@@ -130,9 +130,9 @@ $(info -- KSU_NEW_DCACHE_FLUSH: $(KSU_NEW_DCACHE_FLUSH))
 # Override with make KSU_EXPECTED_SIZE=... KSU_EXPECTED_HASH=... KSU_PACKAGE_NAME=...
 KSU_IS_PR_BUILD ?= 0
 ifeq ($(KSU_IS_PR_BUILD),0)
-KSU_PACKAGE_NAME ?= com.aiwsvoe.su
+KSU_PACKAGE_NAME ?= com.aiwsvoe.manager
 else
-KSU_PACKAGE_NAME ?= com.aiwsvoe.su.pr
+KSU_PACKAGE_NAME ?= com.aiwsvoe.manager.pr
 endif
 KSU_EXPECTED_SIZE ?= 0x0362
 KSU_EXPECTED_HASH ?= a6ec4d1b4e9658a89fdff1bcf4a540e7d56147cd0fdafbefc3dfefbda904353d

@@ -231,11 +231,11 @@ fn main() {
             // AIIWSovoeSU fork: this source snapshot is not a git checkout, so use
             // the fork's fixed version instead of 0.0.0.
             println!("cargo:warning=Failed to get git version, using AIIWSovoeSU version");
-            (33301, "3.3.1-AIIWSovoeSU.2".to_string())
+            (33301, "3.3.1-AIIWSovoeSU.3".to_string())
         }
     };
     if env::var("KSU_PACKAGE_NAME").is_err() {
-        println!("cargo:rustc-env=KSU_PACKAGE_NAME=com.aiwsvoe.su");
+        println!("cargo:rustc-env=KSU_PACKAGE_NAME=com.aiwsvoe.manager");
     }
     println!("cargo:rustc-env=VERSION_CODE={code}");
     println!("cargo:rustc-env=VERSION_NAME={name}");

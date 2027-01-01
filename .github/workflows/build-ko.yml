@@ -8,7 +8,7 @@ on:
 
 env:
   SOURCE_ROOT: src/KernelSU-3.3.1
-  KSU_PACKAGE_NAME: com.aiwsvoe.su
+  KSU_PACKAGE_NAME: com.aiwsvoe.manager
   KSU_EXPECTED_SIZE: "0x0362"
   KSU_EXPECTED_HASH: "a6ec4d1b4e9658a89fdff1bcf4a540e7d56147cd0fdafbefc3dfefbda904353d"
   KSU_VERSION: "33301"
@@ -69,7 +69,7 @@ jobs:
             echo "ERROR: upstream KernelSU certificate hash is still present in $OUT_KO"
             exit 1
           fi
-          if ! grep -aq "com.aiwsvoe.su" "$OUT_KO"; then
+          if ! grep -aq "com.aiwsvoe.manager" "$OUT_KO"; then
             echo "ERROR: AIIWSovoeSU package name is missing from $OUT_KO"
             exit 1
           fi
